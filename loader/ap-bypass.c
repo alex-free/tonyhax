@@ -2812,6 +2812,18 @@ void activate_anti_anti_piracy(char * bootfile, const int32_t load_addr)
         install_cheat_engine();
     } else if
 
+// World Soccer Winning Eleven 2002
+       ((strcmp("SLPM_870.56", bootfile)) == 0) { // Japan
+        /*
+        D01115C2 1440
+        801115C2 1000
+        Skips mod-check completely. OPENNING.BIN already jumps over the check when its 'already checked' flag is set, this makes that jump unconditional.
+        */
+          add_D0_code(0x801115C2, 0x1440);
+          add_80_code(0x801115C2, common_routine_return_patch_val);
+        install_cheat_engine();
+    } else if
+
 // XI[SAI] Jumbo
        ((strcmp("SCPS_101.23", bootfile)) == 0) { // Japan
            /*

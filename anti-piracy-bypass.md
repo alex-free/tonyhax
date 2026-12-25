@@ -603,6 +603,7 @@ _List Notes:_
 | [Wip3out (Europe) (En,Fr,De,Es,It)](http://redump.org/disc/355/) | [LibCrypt](#libcrypt) | Unknown. | NO, patch disc with [LibCrypt patcher](https://alex-free.github.io/libcrypt-patcher). |
 | [World Soccer Jikkyou Winning Eleven 4 (Japan) (Rev 0)](http://redump.org/disc/4934/) | [APv2](#apv2) | As soon as the Japan Olympic Committee screen appears. | YES |
 | [World Soccer Jikkyou Winning Eleven 4 (Japan) (Rev 1)](http://redump.org/disc/6889/) | [APv2](#apv2) | As soon as the Japan Olympic Committee screen appears. | YES |
+| [World Soccer Winning Eleven 2002 (Japan)](http://redump.org/disc/12751/) | [APv2](#apv2) | After the logo and license screens, before the opening FMV. | YES |
 | [XI[SAI] Jumbo (Japan)](http://redump.org/disc/8372/) | [APv2](#apv2) | Boot. | YES |
 | [Yu-Gi-Oh! Forbidden Memories (Europe)](http://redump.org/disc/1053/) | [APv2](#apv2) | Boot. | YES |
 | [Yu-Gi-Oh! Forbidden Memories (France)](http://redump.org/disc/28263/) | [APv2](#apv2) | Boot. | YES |
